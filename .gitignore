@@ -1,0 +1,50 @@
+# Compiled class files
+*.class
+bin/
+*.jar
+*.war
+*.ear
+
+# IDE files
+.idea/
+*.iml
+.vscode/
+.settings/
+.project
+.classpath
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Temporary files
+*.tmp
+*.temp
+*~
+
+# Log files
+*.log
+
+# Results and output files
+results/*.csv
+results/*.txt
+instances/*.vrp
+
+# Backup files
+*.bak
+*.backup
+
+# Maven/Gradle (if added later)
+target/
+build/
+.gradle/
+
+# Package files
+*.zip
+*.tar.gz
+*.rar

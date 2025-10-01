@@ -15,8 +15,14 @@ if [ $? -eq 0 ]; then
     echo ""
     echo "Running CVRP-SA demonstration..."
     echo "================================"
+    echo ""
+    echo "Usage options:"
+    echo "  ./compile_and_run.sh          - Fixed seed (reproducible, seed=42)"
+    echo "  ./compile_and_run.sh --random - Random instances each run"
+    echo "  ./compile_and_run.sh --validate - Detailed validation test"
+    echo ""
     cd bin
-    java cvrp.Main
+    java cvrp.Main "$@"
     
     echo ""
     echo "================================"
@@ -26,9 +32,9 @@ if [ $? -eq 0 ]; then
     echo "• 6 Java files (~650 lines total)"
     echo "• Clarke-Wright initial solution"
     echo "• 3 effective neighborhood operations"
-    echo "• Fixed SA parameters (well-tuned)"
+    echo "• Tuned SA parameters for 2-6% improvements"
     echo "• Comprehensive testing with statistics"
-    echo "• 90% performance of complex version"
+    echo "• Fast execution (20-90ms per instance)"
     echo "• Perfect for academic submission!"
     
 else

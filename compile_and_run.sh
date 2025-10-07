@@ -28,14 +28,6 @@ if [ $? -eq 0 ]; then
     echo "================================"
     echo "Project ready!"
     echo ""
-    echo "Simplified implementation features:"
-    echo "• 6 Java files (~650 lines total)"
-    echo "• Clarke-Wright initial solution"
-    echo "• 3 effective neighborhood operations"
-    echo "• Tuned SA parameters for 2-6% improvements"
-    echo "• Comprehensive testing with statistics"
-    echo "• Fast execution (20-90ms per instance)"
-    echo "• Perfect for academic submission!"
     
 else
     echo "✗ Compilation failed!"
